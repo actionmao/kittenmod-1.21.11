@@ -1,0 +1,9 @@
+{
+  "block.kittenmod.freezing_snow_block": "Freezing Snow Block",
+  "item.kittenmod.freezing_snow_bucket": "Freezing Snow Bucket",
+  "item.kittenmod.freezing_snowball": "Freezing Snowball",
+  "item.kittenmod.ice_powder": "Ice Powder",
+  "item.kittenmod.powder_snowball": "Powder Snowball",
+  "item.kittenmod.tiny_ice_powder": "Tiny Ice Powder",
+  "itemGroup.kittenmod.freezing": "Freezing Theme"
+}

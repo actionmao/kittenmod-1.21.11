@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:powder_snow_bucket"
+  ],
+  "result": {
+    "count": 4,
+    "id": "kittenmod:powder_snowball"
+  }
+}

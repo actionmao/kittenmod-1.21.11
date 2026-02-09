@@ -1,0 +1,14 @@
+// 1.21.11	2026-02-08T11:33:10.6792316	Model Definitions - kittenmod
+270fbc2db28c038048955dec840ab18d15ca7bff assets/kittenmod/blockstates/freezing_snow_block.json
+446e6d216380af59652521d6555eaaabd581b0ee assets/kittenmod/items/freezing_snowball.json
+50c9561f130128f5b6c404cacee8b1ee6b11670b assets/kittenmod/items/freezing_snow_block.json
+b3993dad0dafb70b1cad21f786bbc89fca73f628 assets/kittenmod/items/freezing_snow_bucket.json
+f741b9725117098c310be9a1d2c62ac718a742a0 assets/kittenmod/items/ice_powder.json
+aa1261e2f0999c4a40af28e5185be5b1a2cb7aee assets/kittenmod/items/powder_snowball.json
+0ad8aeb808c220bc945230239e2f301b66e7e3e0 assets/kittenmod/items/tiny_ice_powder.json
+8459829407b7541b1e79df36d17c67a06d8e238b assets/kittenmod/models/block/freezing_snow_block.json
+122a661315ce227b2e54d404b1f646124cdab93d assets/kittenmod/models/item/freezing_snowball.json
+7a979aa55e31e5c2641f8d7a1e869b288080778c assets/kittenmod/models/item/freezing_snow_bucket.json
+ad91ba4d483e26db50dd8e2faafb6e4b79e363d4 assets/kittenmod/models/item/ice_powder.json
+9c1241e704fd3d0c5145bb0113c5017d4e7fef06 assets/kittenmod/models/item/powder_snowball.json
+9a79070c32b576b25cf9d1f4ca22b75d85aabe7f assets/kittenmod/models/item/tiny_ice_powder.json

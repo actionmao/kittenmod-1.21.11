@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kittenmod:freezing_snow_bucket"
+  ],
+  "result": {
+    "count": 4,
+    "id": "kittenmod:freezing_snowball"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "block.kittenmod.freezing_snow_block": "霜冻雪块",
+  "item.kittenmod.freezing_snow_bucket": "霜冻雪桶",
+  "item.kittenmod.freezing_snowball": "霜冻雪球",
+  "item.kittenmod.ice_powder": "碎冰",
+  "item.kittenmod.powder_snowball": "细雪球",
+  "item.kittenmod.tiny_ice_powder": "碎冰冰",
+  "itemGroup.kittenmod.freezing": "霜冻主题"
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_freezing_snowball": {
+      "conditions": {
+        "items": [
+          {
+            "items": "kittenmod:freezing_snowball"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:freezing_snow_bucket"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_freezing_snowball"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:freezing_snow_bucket"
+    ]
+  }
+}

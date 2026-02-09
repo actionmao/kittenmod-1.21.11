@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:freezing_snowball_from_powder"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_tiny_ice_powder": {
+      "conditions": {
+        "items": [
+          {
+            "items": "kittenmod:tiny_ice_powder"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_tiny_ice_powder"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:freezing_snowball_from_powder"
+    ]
+  }
+}
