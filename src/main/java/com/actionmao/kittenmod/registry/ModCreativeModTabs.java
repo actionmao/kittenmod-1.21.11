@@ -18,9 +18,9 @@ public class ModCreativeModTabs {
             .icon(() -> ModItems.FREEZING_SNOWBALL.get().getDefaultInstance())
             .displayItems((parameters, output) -> {
                 output.accept(ModItems.POWDER_SNOWBALL.get());
-                output.accept(ModItems.FREEZING_SNOWBALL.get());
-                output.accept(ModItems.ICE_POWDER);
-                output.accept(ModItems.TINY_ICE_POWDER);
+                //output.accept(ModItems.FREEZING_SNOWBALL.get());
+                //output.accept(ModItems.ICE_POWDER);
+                //output.accept(ModItems.TINY_ICE_POWDER);
             }).build());
 
 

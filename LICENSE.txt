@@ -1,9 +1,8 @@
 MIT License
 
-Copyright (c) 2023 NeoForged project
+Copyright (c) 2026 ActionMao <actionmao1@gmail.com>
 
-This license applies to the template files as supplied by github.com/NeoForged/MDK
-
+This license applies to all files in the KittenMod project (Minecraft 1.21.11 NeoForge mod), including but not limited to source code, resource files, configuration files, and documentation.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

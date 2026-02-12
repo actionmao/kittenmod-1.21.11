@@ -1,3 +1,9 @@
+/*
+ * Copyright (c) 2026 ActionMao
+ *
+ * This file is part of KittenMod, licensed under the MIT License.
+ * See the LICENSE file in the project root for full license details.
+ */
 package com.actionmao.kittenmod;
 
 import com.actionmao.kittenmod.datagen.*;
@@ -56,7 +62,7 @@ public class KittenMod {
 
     private void addCreative(BuildCreativeModeTabContentsEvent event) {
         if (event.getTabKey() == CreativeModeTabs.NATURAL_BLOCKS) {
-            event.accept(ModBlocks.FREEZING_SNOW_BLOCK.get());
+//            event.accept(ModBlocks.FREEZING_SNOW_BLOCK.get());
         }
     }
 

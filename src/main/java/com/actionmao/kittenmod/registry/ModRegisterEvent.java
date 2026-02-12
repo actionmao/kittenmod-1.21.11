@@ -7,6 +7,7 @@ public class ModRegisterEvent {
     public static void register(IEventBus modEventBus) {
         ModBlocks.BLOCKS.register(modEventBus);
         ModItems.ITEMS.register(modEventBus);
+        ModEntityType.ENTITY_TYPES.register(modEventBus);
         ModCreativeModTabs.CREATIVE_MODE_TABS.register(modEventBus);
         KittenMod.LOGGER.info("Finished Registry Statement");
 

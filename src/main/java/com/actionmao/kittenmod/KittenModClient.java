@@ -1,6 +1,9 @@
 package com.actionmao.kittenmod;
 
+import com.actionmao.kittenmod.registry.ModEntityType;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.entity.EntityRenderers;
+import net.minecraft.client.renderer.entity.ThrownItemRenderer;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModContainer;
@@ -27,5 +30,6 @@ public class KittenModClient {
         // Some client setup code
         KittenMod.LOGGER.info("HELLO FROM CLIENT SETUP");
         KittenMod.LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
+        EntityRenderers.register(ModEntityType.POWDER_SNOWBALL.get(), ThrownItemRenderer::new);
     }
 }
